@@ -15,6 +15,7 @@ url=$(echo $url | sed "s/#TAR_FILE#/$fileName/g")
 request="curl -fsSLO --compressed $url"
 # @retry if curl fails
 /opt/tmp/images/retry.sh "$request"
+printf '%s  %s\n' "$TAR_FILE_SHA256" "$fileName" | sha256sum --check --strict
 installationDir="$INSTALLED_HUGO_VERSIONS_DIR/${VERSION}"
 mkdir -p "$installationDir"
 tar -xzf "$fileName" -C "$installationDir"
