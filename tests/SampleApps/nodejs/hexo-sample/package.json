@@ -12,7 +12,7 @@
     "version": "7.3.0"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "ejs": "3.1.10",
     "hexo": "^7.3.0",
     "hexo-generator-archive": "^2.0.0",
