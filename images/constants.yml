@@ -73,7 +73,7 @@ variables:
   node20Version: 20.20.2
   node22Version: 22.24.0
   node24Version: 24.24.0
-  node26Version: 26.15.0
+  node26Version: 26.15.1
   php81Version: 8.1.34
   php81Version_SHA: ffa9e0982e82eeaea848f57687b425ed173aa278fe563001310ae2638db5c251
   php82Version: 8.2.37
