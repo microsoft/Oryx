@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "express": "^4.13.3",
-    "tedious": "^3.0.1"
+    "tedious": "^20.4.1"
   }
 }
